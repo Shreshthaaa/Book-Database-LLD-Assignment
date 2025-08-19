@@ -4,7 +4,8 @@ public class Driver {
     public static void main(String[] args) {
         String filePath = "bestsellers with categories.csv";
 
-        List<Book> books = DatasetReader.readBooks(filePath);
+        BookReader datasetReader = new DatasetReader();
+        List<Book> books = datasetReader.readBooks(filePath);
 
         for (Book book : books) {
             book.printDetails();

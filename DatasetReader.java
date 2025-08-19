@@ -1,8 +1,9 @@
 import java.io.*;
 import java.util.*;
 
-public class DatasetReader {
-    public static List<Book> readBooks(String filePath) {
+public class DatasetReader implements BookReader {
+    @Override
+    public List<Book> readBooks(String filePath) {
         List<Book> books = new ArrayList<>();
         String line = "";
         try (BufferedReader br = new BufferedReader(new FileReader(filePath))) {
